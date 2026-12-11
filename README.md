@@ -1,4 +1,4 @@
-# mmallocate
+# mmallocate memory dumper
 
 kernel memory dumper for windows. maps a driver via kdmapper that reads process memory through physical page table walks (CR3-based), then reconstructs valid PE files from the live in-memory image. captures the unpacked/decrypted state of a running process, so runtime protections are already resolved in the dump.
 
