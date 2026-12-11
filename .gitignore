@@ -1,0 +1,13 @@
+build/
+.vs/
+imgui/
+*.exe
+*.sys
+*.ilk
+*.pdb
+*.obj
+*.log
+*.user
+*.suo
+*_dump/
+imgui.ini
